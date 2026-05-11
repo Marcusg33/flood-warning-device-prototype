@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Flood Warning — Admin</title>
+<link rel="stylesheet" href="/static/admin.css">
+</head>
+<body>
+<div id="admin-shell">
+  <h1>FLOOD WARNING DEMO — ADMIN</h1>
+
+  <section id="scenario-section">
+    <h2>Trigger Scenario</h2>
+    <div id="scenario-buttons">
+      <button class="scenario-btn" data-id="all_clear">ALL CLEAR</button>
+      <button class="scenario-btn" data-id="minor_warning">MINOR WARNING</button>
+      <button class="scenario-btn" data-id="moderate_warning">MODERATE WARNING</button>
+      <button class="scenario-btn" data-id="major_warning">MAJOR WARNING</button>
+    </div>
+  </section>
+
+  <section id="status-section">
+    <h2>Current State</h2>
+    <div id="current-scenario">—</div>
+    <div id="change-id">Change ID: —</div>
+    <div id="changed-at">Changed: —</div>
+  </section>
+
+  <section id="device-section">
+    <h2>Device Links</h2>
+    <div id="device-links">Loading...</div>
+  </section>
+
+  <div id="log"></div>
+</div>
+<script src="/static/admin.js"></script>
+</body>
+</html>

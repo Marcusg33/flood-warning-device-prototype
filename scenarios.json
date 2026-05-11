@@ -1,0 +1,150 @@
+{
+  "all_clear": {
+    "id": "all_clear",
+    "label": "All Clear",
+    "level": "none",
+    "river_forecast_m": 0.3,
+    "affected_below_m": 0,
+    "siren": false,
+    "text": {
+      "en": {
+        "headline": "ALL CLEAR",
+        "body": "No flood warnings are currently in effect for the Maribyrnong River. River level is 0.3m above normal. Continue to monitor conditions via the SES website.",
+        "personalised": {
+          "low": "Your property at ~4m elevation is not under any current warning. No action required.",
+          "mid": "Your property at ~8m elevation is not under any current warning. No action required.",
+          "high": "Your property at ~18m elevation is not under any current warning. No action required."
+        }
+      },
+      "zh": {
+        "headline": "解除警报",
+        "body": "马里比农河目前没有洪水预警。河流水位比正常高0.3米。请继续通过SES网站监测情况。",
+        "personalised": {
+          "low": "您位于约4米海拔的房产目前没有任何警报。无需采取行动。",
+          "mid": "您位于约8米海拔的房产目前没有任何警报。无需采取行动。",
+          "high": "您位于约18米海拔的房产目前没有任何警报。无需采取行动。"
+        }
+      },
+      "vi": {
+        "headline": "AN TOÀN",
+        "body": "Hiện không có cảnh báo lũ lụt nào cho Sông Maribyrnong. Mực nước sông cao hơn bình thường 0,3m. Tiếp tục theo dõi tình hình qua trang web SES.",
+        "personalised": {
+          "low": "Tài sản của bạn ở độ cao ~4m hiện không có cảnh báo. Không cần hành động.",
+          "mid": "Tài sản của bạn ở độ cao ~8m hiện không có cảnh báo. Không cần hành động.",
+          "high": "Tài sản của bạn ở độ cao ~18m hiện không có cảnh báo. Không cần hành động."
+        }
+      }
+    }
+  },
+  "minor_warning": {
+    "id": "minor_warning",
+    "label": "Minor Warning",
+    "level": "minor",
+    "river_forecast_m": 2.5,
+    "affected_below_m": 5,
+    "siren": false,
+    "text": {
+      "en": {
+        "headline": "MINOR FLOOD WARNING",
+        "body": "SES has issued a Minor Flood Warning for the Maribyrnong River. River forecast to reach 2.5m above normal. Flooding expected in low-lying areas below 5m elevation.",
+        "personalised": {
+          "low": "Your property at ~4m is in the affected zone. Move valuables above floor level. Monitor updates closely.",
+          "mid": "Your property at ~8m elevation is not directly affected by this warning. Stay informed.",
+          "high": "Your property at ~18m elevation is not at risk in this scenario. No action required."
+        }
+      },
+      "zh": {
+        "headline": "小洪水警报",
+        "body": "SES已对马里比农河发出小洪水警报。预计河流水位将比正常高2.5米。低于5米海拔的低洼地区预计将发生洪水。",
+        "personalised": {
+          "low": "您位于约4米的房产处于受影响区域。请将贵重物品移至地面以上。密切关注更新信息。",
+          "mid": "您位于约8米海拔的房产不受此次警报直接影响。请保持关注。",
+          "high": "您位于约18米海拔的房产在此情景中没有风险。无需采取行动。"
+        }
+      },
+      "vi": {
+        "headline": "CẢNH BÁO LŨ NHỎ",
+        "body": "SES đã ban hành Cảnh báo Lũ Nhỏ cho Sông Maribyrnong. Dự báo sông sẽ cao hơn bình thường 2,5m. Các vùng trũng thấp dưới 5m dự kiến bị ngập.",
+        "personalised": {
+          "low": "Tài sản của bạn ở ~4m nằm trong vùng bị ảnh hưởng. Hãy di chuyển đồ vật có giá trị lên cao. Theo dõi cập nhật chặt chẽ.",
+          "mid": "Tài sản của bạn ở ~8m không bị ảnh hưởng trực tiếp. Hãy tiếp tục theo dõi.",
+          "high": "Tài sản của bạn ở ~18m không có nguy cơ trong tình huống này. Không cần hành động."
+        }
+      }
+    }
+  },
+  "moderate_warning": {
+    "id": "moderate_warning",
+    "label": "Moderate Warning",
+    "level": "moderate",
+    "river_forecast_m": 4.0,
+    "affected_below_m": 8,
+    "siren": false,
+    "text": {
+      "en": {
+        "headline": "MODERATE FLOOD WARNING",
+        "body": "SES has issued a Moderate Flood Warning. River forecast to reach 4m above normal. Properties below 8m elevation are at risk. Prepare to relocate or evacuate if conditions worsen.",
+        "personalised": {
+          "low": "Your property at ~4m is at significant risk. Move important items upstairs now. Be ready to evacuate on short notice.",
+          "mid": "Your property at ~8m is in the affected zone. Move valuables above floor level and prepare an evacuation bag.",
+          "high": "Your property at ~18m elevation is not at risk in this scenario. No action required."
+        }
+      },
+      "zh": {
+        "headline": "中度洪水警报",
+        "body": "SES已发出中度洪水警报。预计河流水位将比正常高4米。低于8米海拔的房产面临风险。如情况恶化，请准备迁移或疏散。",
+        "personalised": {
+          "low": "您位于约4米的房产面临重大风险。现在将重要物品移至楼上。随时准备疏散。",
+          "mid": "您位于约8米的房产处于受影响区域。将贵重物品移至地面以上，准备好疏散包。",
+          "high": "您位于约18米海拔的房产在此情景中没有风险。无需采取行动。"
+        }
+      },
+      "vi": {
+        "headline": "CẢNH BÁO LŨ VỪA",
+        "body": "SES đã ban hành Cảnh báo Lũ Vừa. Dự báo sông cao hơn bình thường 4m. Các tài sản dưới 8m có nguy cơ. Chuẩn bị di dời hoặc sơ tán nếu điều kiện xấu đi.",
+        "personalised": {
+          "low": "Tài sản của bạn ở ~4m có nguy cơ đáng kể. Di chuyển đồ vật quan trọng lên tầng trên ngay. Sẵn sàng sơ tán.",
+          "mid": "Tài sản của bạn ở ~8m nằm trong vùng bị ảnh hưởng. Di chuyển đồ vật quý lên cao và chuẩn bị túi sơ tán.",
+          "high": "Tài sản của bạn ở ~18m không có nguy cơ trong tình huống này. Không cần hành động."
+        }
+      }
+    }
+  },
+  "major_warning": {
+    "id": "major_warning",
+    "label": "Major Warning",
+    "level": "major",
+    "river_forecast_m": 6.0,
+    "affected_below_m": 12,
+    "siren": true,
+    "text": {
+      "en": {
+        "headline": "MAJOR FLOOD WARNING",
+        "body": "SES has issued a Major Flood Warning. EVACUATION RECOMMENDED. River forecast to reach 6m above normal. Properties below 12m elevation are at risk. Leave now if it is safe to do so.",
+        "personalised": {
+          "low": "Your property at ~4m faces severe inundation risk. EVACUATE NOW. Do not wait for water to arrive. Take your emergency kit and go.",
+          "mid": "Your property at ~8m faces significant inundation risk. Evacuate now if you can do so safely.",
+          "high": "Your property at ~18m elevation is not at risk in this scenario. No evacuation required, but stay alert."
+        }
+      },
+      "zh": {
+        "headline": "重大洪水警报",
+        "body": "SES已发出重大洪水警报。建议疏散。预计河流水位将比正常高6米。低于12米海拔的房产面临风险。如果安全，请立即离开。",
+        "personalised": {
+          "low": "您位于约4米的房产面临严重淹没风险。立即疏散。不要等洪水到来。带上应急包，立即离开。",
+          "mid": "您位于约8米的房产面临重大淹没风险。如果可以安全进行，请立即疏散。",
+          "high": "您位于约18米海拔的房产在此情景中没有风险。无需疏散，但请保持警惕。"
+        }
+      },
+      "vi": {
+        "headline": "CẢNH BÁO LŨ LỚN",
+        "body": "SES đã ban hành Cảnh báo Lũ Lớn. KHUYẾN NGHỊ SƠ TÁN. Dự báo sông cao hơn bình thường 6m. Tài sản dưới 12m có nguy cơ. Hãy rời đi ngay nếu an toàn.",
+        "personalised": {
+          "low": "Tài sản của bạn ở ~4m có nguy cơ ngập nghiêm trọng. SƠ TÁN NGAY. Đừng chờ nước đến. Lấy túi khẩn cấp và đi.",
+          "mid": "Tài sản của bạn ở ~8m có nguy cơ ngập đáng kể. Sơ tán ngay nếu có thể làm an toàn.",
+          "high": "Tài sản của bạn ở ~18m không có nguy cơ trong tình huống này. Không cần sơ tán, nhưng hãy cảnh giác."
+        }
+      }
+    }
+  }
+}

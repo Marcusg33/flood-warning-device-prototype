@@ -1,0 +1,93 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #1a1a2e;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 24px;
+  font-family: monospace;
+}
+
+#device-shell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+#device-label {
+  color: #888;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 6px;
+}
+
+canvas#screen {
+  display: block;
+  /* 2× scale, pixelated so it looks embedded not web */
+  width: 960px;
+  height: 640px;
+  image-rendering: pixelated;
+  border: 3px solid #444;
+}
+
+#button-row {
+  display: flex;
+  gap: 0;
+  width: 960px;
+  background: #222;
+  border: 3px solid #444;
+  border-top: none;
+}
+
+.hw-button {
+  flex: 1;
+  text-align: center;
+  padding: 14px 0;
+  font-family: monospace;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #ccc;
+  cursor: pointer;
+  border-right: 2px solid #444;
+  user-select: none;
+  transition: none;
+}
+.hw-button:last-child { border-right: none; }
+.hw-button:active, .hw-button.pressed {
+  background: #444;
+  color: #fff;
+}
+.hw-button.empty { color: #444; cursor: default; }
+
+#debug-overlay {
+  width: 960px;
+  background: rgba(0,0,0,0.85);
+  border: 2px solid #333;
+  margin-top: 4px;
+  padding: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+#debug-overlay.hidden { display: none; }
+#debug-stats {
+  font-family: monospace;
+  font-size: 11px;
+  color: #ccc;
+  border-bottom: 1px solid #333;
+  padding-bottom: 8px;
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+#debug-log {
+  font-family: monospace;
+  font-size: 11px;
+  color: #0f0;
+}
+#debug-log div { margin-bottom: 2px; }
+
+/* Night mode dim */
+canvas#screen.night { opacity: 0.4; }

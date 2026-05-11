@@ -1,0 +1,47 @@
+{
+  "persona_en_lowground": {
+    "id": "persona_en_lowground",
+    "display_name": "Alex (English, low ground)",
+    "language": "en",
+    "text_render_mode": "device",
+    "elevation_m": 4.0,
+    "accessibility_mode": "none",
+    "night_mode_default": false
+  },
+  "persona_zh_lowground": {
+    "id": "persona_zh_lowground",
+    "display_name": "Mei (Chinese, low ground)",
+    "language": "zh",
+    "text_render_mode": "server_png",
+    "elevation_m": 4.0,
+    "accessibility_mode": "none",
+    "night_mode_default": false
+  },
+  "persona_vi_midground": {
+    "id": "persona_vi_midground",
+    "display_name": "Linh (Vietnamese, mid ground)",
+    "language": "vi",
+    "text_render_mode": "device",
+    "elevation_m": 8.0,
+    "accessibility_mode": "none",
+    "night_mode_default": false
+  },
+  "persona_blind_en": {
+    "id": "persona_blind_en",
+    "display_name": "Sam (English, blind mode)",
+    "language": "en",
+    "text_render_mode": "device",
+    "elevation_m": 4.0,
+    "accessibility_mode": "blind",
+    "night_mode_default": false
+  },
+  "persona_en_highground": {
+    "id": "persona_en_highground",
+    "display_name": "Jordan (English, high ground)",
+    "language": "en",
+    "text_render_mode": "device",
+    "elevation_m": 18.0,
+    "accessibility_mode": "none",
+    "night_mode_default": true
+  }
+}

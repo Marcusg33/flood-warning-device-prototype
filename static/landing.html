@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Flood Warning Demo</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #111; color: #eee; font-family: monospace; padding: 40px; }
+h1 { color: #0cf; font-size: 20px; letter-spacing: 2px; margin-bottom: 8px; }
+p.sub { color: #888; font-size: 12px; margin-bottom: 32px; }
+h2 { font-size: 12px; color: #888; letter-spacing: 1px; margin-bottom: 12px; margin-top: 24px; }
+a { color: #0cf; text-decoration: none; display: block; margin-bottom: 8px; font-size: 13px; }
+a:hover { text-decoration: underline; }
+.admin-link { color: #f80; font-size: 15px; font-weight: bold; margin-top: 8px; }
+.sep { border-top: 1px solid #333; margin: 24px 0; }
+</style>
+</head>
+<body>
+<h1>MARIBYRNONG FLOOD WARNING DEVICE</h1>
+<p class="sub">Software Prototype Demo — Open one device tab per laptop</p>
+
+<h2>DEVICE TABS</h2>
+<a href="/device?id=persona_en_lowground" target="_blank">1. Alex (English, low ground)  →  /device?id=persona_en_lowground</a>
+<a href="/device?id=persona_zh_lowground" target="_blank">2. Mei (Chinese, low ground)  →  /device?id=persona_zh_lowground</a>
+<a href="/device?id=persona_vi_midground" target="_blank">3. Linh (Vietnamese, mid ground)  →  /device?id=persona_vi_midground</a>
+<a href="/device?id=persona_blind_en" target="_blank">4. Sam (English, blind mode)  →  /device?id=persona_blind_en</a>
+<a href="/device?id=persona_en_highground" target="_blank">5. Jordan (English, high ground)  →  /device?id=persona_en_highground</a>
+
+<div class="sep"></div>
+<h2>ADMIN (PRESENTER ONLY)</h2>
+<a class="admin-link" href="/admin" target="_blank">Admin Panel  →  /admin</a>
+
+<div class="sep"></div>
+<h2>KEYBOARD SHORTCUTS (on device tabs)</h2>
+<p style="font-size:12px;color:#888;line-height:1.8">
+  1 = Left button (ACK)<br>
+  2 = Middle button (NEXT view)<br>
+  3 = Right button (REPEAT audio)<br>
+  D = Toggle debug overlay
+</p>
+</body>
+</html>

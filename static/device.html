@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flood Warning Device</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/device.css">
+</head>
+<body>
+<div id="device-shell">
+  <div id="device-label">FLOOD WARNING DEVICE</div>
+
+  <!-- 480×320 canvas scaled 2× -->
+  <canvas id="screen" width="480" height="320"></canvas>
+
+  <!-- Physical buttons below canvas -->
+  <div id="button-row">
+    <div class="hw-button" id="btn-left"  data-key="1">ACK</div>
+    <div class="hw-button" id="btn-mid"   data-key="2">NEXT</div>
+    <div class="hw-button" id="btn-right" data-key="3">REPEAT</div>
+  </div>
+
+  <!-- Debug overlay (toggle with 'd') -->
+  <div id="debug-overlay" class="hidden">
+    <div id="debug-stats"></div>
+    <div id="debug-log"></div>
+  </div>
+</div>
+
+<!-- Hidden audio elements -->
+<audio id="audio-warning" preload="auto"></audio>
+<audio id="audio-siren"   preload="auto" loop></audio>
+<audio id="audio-button"  preload="auto"></audio>
+
+<script src="/static/device.js"></script>
+</body>
+</html>
